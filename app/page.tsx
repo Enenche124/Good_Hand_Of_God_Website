@@ -197,7 +197,7 @@ export default function Home() {
       </section>
 
       {/* Call to Action */}
-      <section className="py-16 bg-primary-red text-white">
+      <section className="py-12 bg-primary-red text-white" style={{ backgroundColor: '#DC2626' }}>
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-4xl font-bold mb-6">
             Ready to Experience God's Presence?
@@ -209,13 +209,24 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/contact"
-              className="bg-white text-primary-red px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition"
+              className="text-white px-8 py-3 rounded-full font-semibold transition"
+              style={{ backgroundColor: '#FFFFFF', color: '#DC2626' }}
+              onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#f3f4f6'}
+              onMouseLeave={(e) => e.currentTarget.style.backgroundColor = '#FFFFFF'}
             >
               Plan Your Visit
             </Link>
             <Link
               href="/give"
-              className="bg-transparent border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-primary-red transition"
+              className="bg-transparent border-2 border-white text-white px-8 py-3 rounded-full font-semibold transition"
+              onMouseEnter={(e) => {
+                e.currentTarget.style.backgroundColor = '#FFFFFF';
+                e.currentTarget.style.color = '#DC2626';
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.backgroundColor = 'transparent';
+                e.currentTarget.style.color = '#FFFFFF';
+              }}
             >
               Support Our Ministry
             </Link>
